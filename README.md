@@ -75,7 +75,4 @@ terraform destroy
 
 ---
 
-## 👩🏽‍💻 Desenvolvido por
-
-**Jaci Teixeira Santos**  
-Infraestrutura de banco de dados gerenciada via Kubernetes + Terraform + GitHub Actions.
+#### Infraestrutura de banco de dados gerenciada via Kubernetes + Terraform + GitHub Actions.
